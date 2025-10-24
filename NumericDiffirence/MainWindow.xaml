@@ -1,0 +1,34 @@
+﻿<Window x:Class="NumericDiffirence.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NumericDiffirence"
+        mc:Ignorable="d"
+        xmlns:ScottPlot="clr-namespace:ScottPlot.WPF;assembly=ScottPlot.WPF"
+        Title="MainWindow" WindowState="Maximized" WindowStyle="None">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="50"></RowDefinition>
+        </Grid.RowDefinitions>
+        <ScrollViewer HorizontalScrollBarVisibility='Visible' VerticalScrollBarVisibility="Auto">
+
+            <ScottPlot:WpfPlot x:Name="WpfPlot1"/>
+        </ScrollViewer>
+
+        <Grid Grid.Row="1" Width="300" Margin="5">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="Auto"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="50"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Button x:Name="DicrementBtn" Grid.Column="0" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Height="30" Click="DicrementBtn_Click">-</Button>
+            <TextBox x:Name="StepTxt" Grid.Column="1" Height="30" Width="50" Text="{Binding n}"></TextBox>
+            <Button x:Name="IncrementBtn" Grid.Column="2" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Height="30" Click="IncrementBtn_Click">+</Button>
+        </Grid>
+    </Grid>
+</Window>

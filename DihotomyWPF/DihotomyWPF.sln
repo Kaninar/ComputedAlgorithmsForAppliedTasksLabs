@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DihotomyWPF", "DihotomyWPF.csproj", "{DF6863A8-822B-4049-93B1-42E5252A3551}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Interpolation", "..\Interpolation\Interpolation.csproj", "{C994CCDB-808E-4A4D-A663-7552DD94072C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Approximation", "..\Approximation\Approximation.csproj", "{02B2A7F8-FDC8-4E13-9540-5C6569DF22D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NumericDiffirence", "..\NumericDiffirence\NumericDiffirence.csproj", "{7C45B2C5-2C32-4C7C-AD8C-960B1C806D64}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NumericIntegration", "..\NumericIntegration\NumericIntegration.csproj", "{1B6C39B4-BA91-42F6-B146-5A8F6F17C8A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonteCarlo", "..\MonteCarlo\MonteCarlo.csproj", "{66F9A5B4-5A2C-4437-982C-AC13F8020AAE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DF6863A8-822B-4049-93B1-42E5252A3551}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF6863A8-822B-4049-93B1-42E5252A3551}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF6863A8-822B-4049-93B1-42E5252A3551}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF6863A8-822B-4049-93B1-42E5252A3551}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C994CCDB-808E-4A4D-A663-7552DD94072C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C994CCDB-808E-4A4D-A663-7552DD94072C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C994CCDB-808E-4A4D-A663-7552DD94072C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C994CCDB-808E-4A4D-A663-7552DD94072C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02B2A7F8-FDC8-4E13-9540-5C6569DF22D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02B2A7F8-FDC8-4E13-9540-5C6569DF22D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02B2A7F8-FDC8-4E13-9540-5C6569DF22D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02B2A7F8-FDC8-4E13-9540-5C6569DF22D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C45B2C5-2C32-4C7C-AD8C-960B1C806D64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C45B2C5-2C32-4C7C-AD8C-960B1C806D64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C45B2C5-2C32-4C7C-AD8C-960B1C806D64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C45B2C5-2C32-4C7C-AD8C-960B1C806D64}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B6C39B4-BA91-42F6-B146-5A8F6F17C8A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B6C39B4-BA91-42F6-B146-5A8F6F17C8A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B6C39B4-BA91-42F6-B146-5A8F6F17C8A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B6C39B4-BA91-42F6-B146-5A8F6F17C8A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66F9A5B4-5A2C-4437-982C-AC13F8020AAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66F9A5B4-5A2C-4437-982C-AC13F8020AAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66F9A5B4-5A2C-4437-982C-AC13F8020AAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66F9A5B4-5A2C-4437-982C-AC13F8020AAE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
